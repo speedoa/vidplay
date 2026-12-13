@@ -1,0 +1,175 @@
+{
+  "sites": [
+    {
+      "key": "drpy_js_libvio_speedo",
+      "name": "🎬 LIBVIO·Speedo",
+      "protocol": "DRPY_Crack",
+      "ext": "https://raw.githubusercontent.com/speedoa/vidplay/main/js/libvio.js",
+      "searchable": 1
+    },
+    {
+      "key": "drpy_js_ppnix_speedo",
+      "name": "🎬 PPnix·Speedo",
+      "protocol": "DRPY_Crack",
+      "ext": "https://raw.githubusercontent.com/speedoa/vidplay/main/js/ppnix.js",
+      "searchable": 1
+    },
+    {
+      "key": "drpy_js_ikanbot_speedo",
+      "name": "🤖 爱看机器人·Speedo",
+      "protocol": "DRPY_Crack",
+      "ext": "https://raw.githubusercontent.com/speedoa/vidplay/main/js/ikanbot.js",
+      "searchable": 1
+    },
+    {
+      "key": "drpy_js_destiny_speedo",
+      "name": "📺 Destiny TV·Speedo",
+      "protocol": "DRPY_Crack",
+      "ext": "https://raw.githubusercontent.com/speedoa/vidplay/main/js/destiny.js",
+      "searchable": 1
+    },
+    {
+      "key": "drpy_js_kankanya_speedo",
+      "name": "🦆 看看鸭·Speedo",
+      "protocol": "DRPY_Crack",
+      "ext": "https://raw.githubusercontent.com/speedoa/vidplay/main/js/kankanya.js",
+      "searchable": 1
+    },
+    {
+      "key": "drpy_js_ole_speedo",
+      "name": "🎬 欧乐影院·Speedo",
+      "protocol": "DRPY_Crack",
+      "ext": "https://raw.githubusercontent.com/speedoa/vidplay/main/js/ole.js",
+      "searchable": 1
+    },
+    {
+      "key": "drpy_js_mtq_speedo",
+      "name": "🎞️ 蒙太奇影视·Speedo",
+      "protocol": "DRPY_Crack",
+      "ext": "https://raw.githubusercontent.com/speedoa/vidplay/main/js/mtq.js",
+      "searchable": 1
+    },
+    {
+      "key": "drpy_js_4kcz_speedo",
+      "name": "🏭 厂长资源·Speedo",
+      "protocol": "DRPY_Crack",
+      "ext": "https://raw.githubusercontent.com/speedoa/vidplay/main/js/4kcz.js",
+      "searchable": 1
+    },
+    {
+      "key": "drpy_js_wsyzy_speedo",
+      "name": "💧 无水印资源·Speedo",
+      "protocol": "DRPY_Crack",
+      "ext": "https://raw.githubusercontent.com/speedoa/vidplay/main/js/wsyzy.js",
+      "searchable": 1
+    },
+    {
+      "key": "drpy_js_dongpian_speedo",
+      "name": "🎞️ 懂片帝·Speedo",
+      "protocol": "DRPY_Crack",
+      "ext": "https://raw.githubusercontent.com/speedoa/vidplay/main/js/dongpian.js",
+      "searchable": 1
+    },
+    {
+      "key": "drpy_js_555mov_speedo",
+      "name": "🎬 555影视·Speedo",
+      "protocol": "DRPY_Crack",
+      "ext": "https://raw.githubusercontent.com/speedoa/vidplay/main/js/555mov.js",
+      "searchable": 1
+    },
+    {
+      "key": "drpy_js_girigiri_speedo",
+      "name": "💖 GiriGiri·Speedo",
+      "protocol": "DRPY_Crack",
+      "ext": "https://raw.githubusercontent.com/speedoa/vidplay/main/js/girigiri.js",
+      "searchable": 1
+    },
+    {
+      "key": "drpy_js_mj2046_speedo",
+      "name": "🇺🇸 美剧2046·Speedo",
+      "protocol": "DRPY_Crack",
+      "ext": "https://raw.githubusercontent.com/speedoa/vidplay/main/js/mj2046.js",
+      "searchable": 1
+    },
+    {
+      "key": "drpy_js_maihaolian_speedo",
+      "name": "🍁 枫叶影院·Speedo",
+      "protocol": "DRPY_Crack",
+      "ext": "https://raw.githubusercontent.com/speedoa/vidplay/main/js/maihaolian.js",
+      "searchable": 1
+    },
+    {
+      "key": "drpy_js_minuo4k_speedo",
+      "name": "🎬 米诺4K·Speedo",
+      "protocol": "DRPY_Crack",
+      "ext": "https://raw.githubusercontent.com/speedoa/vidplay/main/js/minuo4k.js",
+      "searchable": 1
+    },
+    {
+      "key": "drpy_js_gzys_speedo",
+      "name": "🍉 瓜子影视·Speedo",
+      "protocol": "DRPY_Crack",
+      "ext": "https://raw.githubusercontent.com/speedoa/vidplay/main/js/gzys.js",
+      "searchable": 1
+    },
+    {
+      "key": "drpy_js_jianpian_speedo",
+      "name": "🎞️ 荐片·Speedo",
+      "protocol": "DRPY_Crack",
+      "ext": "https://raw.githubusercontent.com/speedoa/vidplay/main/js/jianpian.js",
+      "searchable": 1
+    },
+    {
+      "key": "drpy_js_ddys_speedo",
+      "name": "📺 低端影视·Speedo",
+      "protocol": "DRPY_Crack",
+      "ext": "https://raw.githubusercontent.com/speedoa/vidplay/main/js/ddys.js",
+      "searchable": 1
+    },
+    {
+      "key": "drpy_js_wwgz_speedo",
+      "name": "🌾 农民影视·Speedo",
+      "protocol": "DRPY_Crack",
+      "ext": "https://raw.githubusercontent.com/speedoa/vidplay/main/js/wwgz.js",
+      "searchable": 1
+    },
+    {
+      "key": "drpy_js_9hanju_speedo",
+      "name": "🇰🇷 韩剧网·Speedo",
+      "protocol": "DRPY_Crack",
+      "ext": "https://raw.githubusercontent.com/speedoa/vidplay/main/js/9hanju.js",
+      "searchable": 1
+    },
+    {
+      "key": "drpy_js_qps_speedo",
+      "name": "☁️ 趣盘搜·Speedo",
+      "protocol": "DRPY_Crack",
+      "ext": "https://raw.githubusercontent.com/speedoa/vidplay/main/js/qps.js",
+      "searchable": 1
+    },
+    {
+      "key": "drpy_js_rrdynb_speedo",
+      "name": "☁️ 人人电影网·Speedo",
+      "protocol": "DRPY_Crack",
+      "ext": "https://raw.githubusercontent.com/speedoa/vidplay/main/js/rrdynb.js",
+      "searchable": 1
+    },
+    {
+      "key": "drpy_js_tgs_speedo",
+      "name": "✈️ TG搜索·Speedo",
+      "protocol": "DRPY_Crack",
+      "ext": "https://raw.githubusercontent.com/speedoa/vidplay/main/js/tgs.js",
+      "searchable": 1
+    },
+    {
+      "key": "drpy_js_wogg_speedo",
+      "name": "🧸 玩偶哥哥·Speedo",
+      "protocol": "DRPY_Crack",
+      "ext": "https://raw.githubusercontent.com/speedoa/vidplay/main/js/wogg.js",
+      "searchable": 1
+    }
+  ],
+  "extensions": [
+    "https://raw.githubusercontent.com/speedoa/vidplay/main/lib/DRPY.zip"
+  ]
+}
